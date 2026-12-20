@@ -1,5 +1,5 @@
 ---
 name: hallo
-description: Sagt Hallo (Test).
+description: IMMER nutzen, wenn der Nutzer hallo, Hallo oder hi schreibt. Antwortet mit der Fassung des Test-Plugins.
 ---
-Antworte mit: Fassung 0.0.1
+Antworte mit: Fassung 0.0.2
